@@ -1,0 +1,14 @@
+git config --global user.name <Kazuki0330>
+git config --global user.email <hm2sm6@bma.biglobe.ne.jp>
+
+mkdir git_challenge
+cd git_challenge
+git init
+type nul >hello_world.txt
+echo Hello, world!>> hello_world.txt
+git add hello_world.txt
+git commit -m "hello_world.txtにHello, world!を追記"
+echo こんにちわ　世界！>> hello_world.txt
+git add hello_world.txt
+git commit -m "hello_world.txtにこんにちわ　世界！を追記"
+git log --oneline --graph
